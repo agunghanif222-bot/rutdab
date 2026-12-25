@@ -53,7 +53,6 @@ header {
 .logo span,
 .footer-content span {
     color: #004a16;
-    color: #;
 }
 
 .nav-menu {
@@ -137,6 +136,9 @@ header {
     border-radius: 15px;
 }
 
+#home .container .img {
+    z-index: 10 ;
+}
 
 /* BENEFITS */
 .benefits {

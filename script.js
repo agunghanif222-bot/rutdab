@@ -6,67 +6,11 @@
 const products = [
     {
         id: 1,
-        name: "Basic Oversize T-Shirt",
-        category: "Kaos",
-        price: 85000,
-        description: "Kaos oversize dengan bahan cotton combed.",
-        image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600"
-    },
-    {
-        id: 2,
-        name: "Classic White Shirt",
-        category: "Kemeja",
-        price: 125000,
-        description: "Kemeja casual untuk gaya sehari-hari.",
-        image: "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600"
-    },
-    {
-        id: 3,
-        name: "Premium Blue Hoodie",
-        category: "Hoodie",
-        price: 175000,
-        description: "Hoodie nyaman dengan desain minimalis.",
-        image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600"
-    },
-    {
-        id: 4,
-        name: "Casual Black Pants",
-        category: "Celana",
-        price: 145000,
-        description: "Celana casual cocok untuk berbagai aktivitas.",
-        image: "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600"
-    },
-    {
-        id: 5,
-        name: "Premium Black T-Shirt",
-        category: "Kaos",
-        price: 95000,
-        description: "Kaos hitam dengan bahan premium.",
-        image: "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=600"
-    },
-    {
-        id: 6,
-        name: "Casual Blue Shirt",
-        category: "Kemeja",
-        price: 135000,
-        description: "Kemeja biru dengan tampilan elegan.",
-        image: "https://images.unsplash.com/photo-1603252109303-2751441dd157?w=600"
-    },
-    {
-        id: 7,
-        name: "Essential Hoodie",
-        category: "Hoodie",
-        price: 185000,
-        description: "Hoodie simpel untuk gaya modern.",
-        image: "https://images.unsplash.com/photo-1578681994506-b8f463449011?w=600"
-    },
-    {
-        id: 8,
-        name: "Relaxed Fit Pants",
-        category: "Celana",
-        price: 155000,
-        description: "Celana relaxed fit yang nyaman.",
-        image: "https://images.unsplash.com/photo-1517438476312-10d79c077509?w=600"
+        name: "Keychain anjing dub",
+        category: "Keychain",
+        price: 50000,
+        description: "3D printing (PLA).",
+        image: "aset/product_rutdab.jpeg"
     }
 ];
 
@@ -79,7 +23,7 @@ const products = [
 // Gunakan kode negara Indonesia 62.
 // Jangan gunakan angka 0 di awal nomor.
 
-const whatsappNumber = "6281234567890";
+const whatsappNumber = "6287896384272";
 
 
 // ===================================
